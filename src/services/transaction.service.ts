@@ -10,7 +10,7 @@ import type {
   Transaction,
   CreateTransactionRequest,
   TransactionSummary,
-} from "@/types/api";
+} from "@/shared/types/api";
 
 class TransactionService {
   /**

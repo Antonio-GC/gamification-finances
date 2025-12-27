@@ -1,7 +1,7 @@
 import { useState, useCallback } from "react";
 
 import { budgetService } from "@/services/budget.service";
-import type { Budget, CreateBudgetDTO, AddIncomeItemDTO, AddExpenseItemDTO } from "@/types/budget";
+import type { Budget, CreateBudgetDTO, AddIncomeItemDTO, AddExpenseItemDTO } from "@/shared/types/budget";
 
 export const useBudget = () => {
   const [ budgets, setBudgets ] = useState<Budget[]>([]);

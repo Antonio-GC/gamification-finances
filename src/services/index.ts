@@ -9,4 +9,4 @@ export { transactionService } from "./transaction.service";
 export { achievementService } from "./achievement.service";
 
 // Re-export types for convenience
-export type * from "@/types/api";
+export type * from "@/shared/types/api";

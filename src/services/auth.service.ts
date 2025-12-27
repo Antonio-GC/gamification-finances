@@ -13,8 +13,8 @@ import type {
   LoginRequest,
   LoginResponse,
   UserProfile,
-} from "@/types/api";
-import { ApplicationError } from "@/utils/errors";
+} from "@/shared/types/api";
+import { ApplicationError } from "@/shared/utils/errors";
 
 class AuthService {
   /**

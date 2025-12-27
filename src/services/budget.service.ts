@@ -1,13 +1,13 @@
 import { apiClient, getAuthToken } from "@/config/api-client";
 import { budgetLogger } from "@/config/logger";
-import type { ApiResponse } from "@/types/api";
+import type { ApiResponse } from "@/shared/types/api";
 import type {
   AddExpenseItemDTO,
   AddIncomeItemDTO,
   Budget,
   BudgetStats,
   CreateBudgetDTO,
-} from "@/types/budget";
+} from "@/shared/types/budget";
 
 const BASE_URL = "/budgets";
 

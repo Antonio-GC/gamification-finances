@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { useNavigate, Outlet } from "react-router";
 
 import { useAuth } from "@/context/AuthContext";
-import Layout from "@/layout";
+import Layout from "@/presentation/layouts";
 
 export const ProtectedRoutes = () => {
   const { isAuthenticated, loading } = useAuth();

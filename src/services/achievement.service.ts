@@ -10,7 +10,7 @@ import type {
   Achievement,
   UserAchievementsResponse,
   UnlockAchievementResponse,
-} from "@/types/api";
+} from "@/shared/types/api";
 
 class AchievementService {
   /**

@@ -6,7 +6,7 @@ import { createContext, useContext, useState, useEffect } from "react";
 import { clearAuthData, setAuthExpiry, setAuthToken } from "@/config/api-client";
 import { authLogger } from "@/config/logger";
 import { authService } from "@/services";
-import type { UserProfile } from "@/types/api";
+import type { UserProfile } from "@/shared/types/api";
 
 interface AuthContextType {
   isAuthenticated: boolean

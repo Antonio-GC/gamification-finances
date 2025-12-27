@@ -1,16 +1,16 @@
 import {  createBrowserRouter, Navigate, RouterProvider } from "react-router";
 
-import { Toaster } from "@/components/ui/toaster";
 import { AuthProvider } from "@/context/AuthContext.tsx";
 import { ThemeProvider } from "@/context/ThemeContext.tsx";
-import Budget from "@/pages/main/budget";
-import BudgetDetail from "@/pages/main/budget/detail";
-import BudgetExpense from "@/pages/main/budget/expense";
-import BudgetIncome from "@/pages/main/budget/income";
-import Dashboard from "@/pages/main/dashboard";
-import Profile from "@/pages/main/profile";
-import Transactions from "@/pages/main/transactions";
-import Signin from "@/pages/onboarding/signin";
+import { Toaster } from "@/presentation/components/ui/toaster";
+import Budget from "@/presentation/pages/main/budget";
+import BudgetDetail from "@/presentation/pages/main/budget/detail";
+import BudgetExpense from "@/presentation/pages/main/budget/expense";
+import BudgetIncome from "@/presentation/pages/main/budget/income";
+import Dashboard from "@/presentation/pages/main/dashboard";
+import Profile from "@/presentation/pages/main/profile";
+import Transactions from "@/presentation/pages/main/transactions";
+import Signin from "@/presentation/pages/onboarding/signin";
 import { ProtectedRoutes } from "@/routes/protected/ProctectedRoutes.tsx";
 
 const router = createBrowserRouter([
